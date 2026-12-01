@@ -1,0 +1,3 @@
+UAT marker commit (GitHub)
+Timestamp: 20261201181837
+Artifact: docs/issues/155-forget-action-rendering/uat-plan.md
