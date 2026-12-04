@@ -1,0 +1,3 @@
+UAT marker commit (GitHub)
+Timestamp: 20261204194622
+Artifact: docs/features/159-abac-condition-display/uat-plan.md
