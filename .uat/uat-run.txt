@@ -1,0 +1,3 @@
+UAT marker commit (GitHub)
+Timestamp: 20261205203140
+Artifact: docs/features/163-complete-attribute-rendering/uat-plan.md
