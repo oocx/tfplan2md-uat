@@ -1,0 +1,3 @@
+UAT marker commit (GitHub)
+Timestamp: 20261206150532
+Artifact: docs/features/166-drift-noise-reduction/uat-plan.md
