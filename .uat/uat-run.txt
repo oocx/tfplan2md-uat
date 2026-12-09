@@ -1,0 +1,3 @@
+UAT marker commit (GitHub)
+Timestamp: 20261209224200
+Artifact: docs/issues/167-rendering-fixes/uat-plan.md
