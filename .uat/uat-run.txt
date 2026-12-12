@@ -1,0 +1,3 @@
+UAT marker commit (GitHub)
+Timestamp: 20261212121202
+Artifact: docs/features/147-guid-display-name-resolution/uat-plan.md
