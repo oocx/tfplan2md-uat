@@ -1,0 +1,3 @@
+UAT marker commit (GitHub)
+Timestamp: 20261212210725
+Artifact: docs/features/170-reduce-binary-size/uat-plan.md
