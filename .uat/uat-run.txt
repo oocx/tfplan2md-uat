@@ -1,0 +1,3 @@
+UAT marker commit (GitHub)
+Timestamp: 20261223175214
+Artifact: docs/issues/174-json-text-leak-and-duplicate-variables/uat-plan.md
